@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.clock_container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed,
+    #9333ea
+  );
+
+  font-family: Inter, sans-serif;
+}
+
+.clock_card {
+  width: 500px;
+  max-width: 90%;
+
+  padding: 40px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+
+  border-radius: 24px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.label {
+  color: rgba(20, 15, 15, 0.8);
+  font-size: 32px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.clock_card h1 {
+  color: rgb(56, 15, 205);
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  margin: 20px 0 10px;
+  font-weight: 700;
+}
+
+.clock_card p {
+  color: rgba(251, 75, 6, 0.9);
+  font-size: 1.2rem;
+}
